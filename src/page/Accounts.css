@@ -1,0 +1,108 @@
+.accounts_page {
+  height: auto;
+  min-height: 90%;
+}
+
+.accounts_wrapper {
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 900px) {
+  .accounts_wrapper {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.accounts_form_panel {
+  width: 100%;
+  max-width: 480px;
+}
+
+.accounts_list_panel {
+  flex: 1;
+  background: white;
+  border-radius: 5px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.accounts_quota {
+  margin: 0.5rem 0 0;
+  font-size: 13px;
+  color: #555;
+}
+
+.accounts_list_panel header h4 {
+  font-size: 20px;
+  color: grey;
+  border-bottom: 1px solid rgb(237, 236, 236);
+  padding-bottom: 0.75rem;
+}
+
+.accounts_list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.account_card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid rgb(230, 230, 230);
+  border-radius: 5px;
+}
+
+.account_card_info h5 {
+  margin: 0 0 0.25rem;
+  color: #333;
+}
+
+.account_number {
+  margin: 0;
+  font-size: 13px;
+  color: gray;
+}
+
+.account_balance {
+  margin: 0.5rem 0 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: blue;
+}
+
+.form_error {
+  color: red;
+  font-size: 13px;
+}
+
+.accounts_form_actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.accounts_edit_btn {
+  background: transparent;
+  color: blue;
+  border: 1px solid blue;
+  padding: 0.4rem 0.75rem;
+  font-size: 14px;
+}
+
+.accounts_cancel_btn {
+  background: #6b7280;
+  color: white;
+}
+
+.accounts_back_btn {
+  margin-top: 0.5rem;
+  background: transparent;
+  color: blue;
+  border: 1px solid blue;
+}

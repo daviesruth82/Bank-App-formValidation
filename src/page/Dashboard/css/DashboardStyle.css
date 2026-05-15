@@ -82,6 +82,15 @@
           background-color: blue;
           color: white;
         }
+
+        .create_account_btn {
+          margin-top: 0.5rem;
+          width: 100%;
+          background: transparent;
+          color: blue;
+          border: 1px solid blue;
+          height: 40px;
+        }
       }
     }
 
@@ -115,6 +124,12 @@
         h2 {
           color: blue;
           font-size: 44px;
+        }
+
+        .selected_account_balance {
+          color: #555;
+          font-size: 14px;
+          margin: 0;
         }
       }
       .Bank_Form_Wrapper_Right_Bottom {

@@ -4,6 +4,7 @@ import DashBoard from "./page/Dashboard/DashBoard";
 import Login from "./page/Auth/Login";
 import SignUp from "./page/Auth/SignUp";
 import NotFound from "./components/NotFound";
+import Accounts from "./page/Accounts";
 
 const App = () => {
   return (
@@ -13,6 +14,7 @@ const App = () => {
         <Route path="/" element={<Login />} />
         <Route path="/signup" element={<SignUp />} />
         <Route path="/dashboard" element={<DashBoard />} />
+        <Route path="/accounts" element={<Accounts />} />
       </Routes>
     </BrowserRouter>
   );

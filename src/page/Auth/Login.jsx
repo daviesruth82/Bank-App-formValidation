@@ -23,7 +23,7 @@ const LoginPage = () => {
 
   const dispatch = useDispatch();
 
-  const { setUser } = useContext(AuthContext);
+  // const { setUser } = useContext(AuthContext);
 
   const navigate = useNavigate();
 
@@ -40,9 +40,15 @@ const LoginPage = () => {
       return;
     }
 
-    setUser(currentUser);
+    // setUser(currentUser);
 
-    localStorage.setItem("loggedInUser", JSON.stringify(currentUser));
+    const userFromList = store.getState().users.list.find(
+      (u) => u.id == currentUser?.id,
+    );
+    localStorage.setItem(
+      "loggedInUser",
+      JSON.stringify(userFromList ?? currentUser),
+    );
 
     alert("Login successful");
 
@@ -81,6 +87,9 @@ const LoginPage = () => {
 
             <div className="input_wrapper password_wrapper">
               <FaLock className="input_icon" />
+
+
+
 
               <input
                 type={showPassword ? "text" : "password"}
